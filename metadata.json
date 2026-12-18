@@ -1,0 +1,6 @@
+{
+  "name": "Félix Pago — Flujo de Remesa WhatsApp a Checkout",
+  "description": "Prototipo interactivo de envío de remesas a Colombia originado en WhatsApp con redirección a pasarela web segura.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
